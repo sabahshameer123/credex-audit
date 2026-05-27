@@ -1,0 +1,6 @@
+{
+  "/page": "app/page.js",
+  "/api/audit/route": "app/api/audit/route.js",
+  "/results/[id]/page": "app/results/[id]/page.js",
+  "/audit/page": "app/audit/page.js"
+}
